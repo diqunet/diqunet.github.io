@@ -16,7 +16,7 @@ DiQuNET thesis defense
 ## Thesis info
 
 __Thesis__: The DiQuNET paradigm for the control of quantum processors<br>
-__Author__: Stefanie Castillo
+__Author__: Stefanie Castillo<br>
 __Affiliation__: University of Innsbruck, AT<br>
 __Submission Date__: Friday, 27 Mar 2026<br>
 __Defense__: Online defense (in English), Monday, 28 Sep 2026, 09:00 GMT+2, 30 min + Q/A<br>
