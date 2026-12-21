@@ -16,6 +16,7 @@ DiQuNET thesis defense
 ## Thesis info
 
 __Thesis__: The DiQuNET paradigm for the control of quantum processors<br>
+__Author__: Stefanie Castillo
 __Affiliation__: University of Innsbruck, AT<br>
 __Submission Date__: Friday, 27 Mar 2026<br>
 __Defense__: Online defense (in English), Monday, 28 Sep 2026, 09:00 GMT+2, 30 min + Q/A<br>
@@ -24,8 +25,8 @@ __Download__: v2.0 2026-09-29 doi: [10.5281/zenodo.23236619](https://doi.org/10.
 
 **Grade**: 1 (excellent)
 
-**Advisors**: Prof. T. Northup (UIBK, AT) and Prof. E. Charbon (EPFL, CH)<br>
-**Evaluator**: Prof. R. van Meter (Keio Uni, JP & Editor-in-Chief of IEEE TQE)<br>
+**Advisors**: Prof. Tracy Northup (UIBK, AT) and Prof. Edoardo Charbon (EPFL, CH)<br>
+**Evaluator**: Prof. Rodney van Meter (Keio Uni, JP and Editor-in-Chief of IEEE TQE)<br>
 **Tech-transfer Mentor**: Jamie Urquhart (Founder of ARM Ltd., UK)
 
 <!-- [diqunet_thesis.pdf](./thesis/diqunet_thesis.pdf) -->
